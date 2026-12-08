@@ -20,4 +20,4 @@ Unlike my enterprise and industrial work, A320 Expert was designed as a niche B2
 
 ### Mobile Apps
 
-Native Android and iOS apps are in development, scheduled for November 2026. They are built with Vue.js and packaged for both app stores with Capacitor, with RevenueCat managing in-app subscriptions.
+Native Android and iOS apps were released at the end of 2026. They are built with Vue.js and packaged for both app stores with Capacitor, with RevenueCat managing in-app subscriptions.

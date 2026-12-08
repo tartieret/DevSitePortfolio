@@ -36,7 +36,7 @@ My responsibilities spanned both strategy and execution, including:
 - Defining the overall platform architecture and long-term technical roadmap.
 - Hands-on implementation of core systems for data ingestion, analytics, and visualization.
 - Designing integration strategies for a wide range of industrial data sources, formats, and enterprise IT environments.
-- Building enterprise-ready capabilities such as customizable dashboards, alerting, flexible APIs, locand secure user and permission management.
+- Building enterprise-ready capabilities such as customizable dashboards, alerting, flexible APIs, and secure user and permission management.
 - Owning security, compliance, and operational reliability required by large industrial and public-sector customers.
 
 ### Features
@@ -51,4 +51,4 @@ My responsibilities spanned both strategy and execution, including:
 - Machine Learning module for asset optimization
 - Bill consolidation: collect and aggregate billing information related to electricity, gas, water, telecom & waste
 - Double offering: cloud SaaS and on-premises deployment
-- Enterprise Compliance and Security (MFA, SOCII...)
+- Enterprise Compliance and Security (MFA, SOC 2...)

@@ -364,7 +364,7 @@ PROJECTS = (
         "summary": "Identifying lane boundaries in video from a front-facing car camera",
         "thumb": "/images/projects/lanes-thumb.png",
         "filters": ["machine-learning"],
-        "technologies": ["Deep Learning", "Keras", "OpenCV"],
+        "technologies": ["Python", "OpenCV", "Computer Vision"],
     },
     {
         "slug": "vehicle-detection",
@@ -372,7 +372,7 @@ PROJECTS = (
         "summary": "A vehicle detection system for self-driving cars",
         "thumb": "/images/projects/vehicle-thumb.png",
         "filters": ["machine-learning"],
-        "technologies": ["Python", "Keras", "OpenCV"],
+        "technologies": ["Python", "scikit-learn", "OpenCV"],
     },
     {
         "slug": "sanfrancisco",

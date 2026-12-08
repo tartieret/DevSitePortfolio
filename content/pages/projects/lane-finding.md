@@ -13,7 +13,7 @@ video:https://www.youtube.com/embed/1xkANfiyPrM
 
 ## Project description
 
-In this project,I wrote a software pipeline to identify lane boundaries in a video from the front of a car.
+In this project, I wrote a software pipeline to identify lane boundaries in a video from the front of a car.
 
 The goals / steps of this project are the following:
 

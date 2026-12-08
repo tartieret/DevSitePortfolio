@@ -42,4 +42,4 @@ I later hired and scaled the engineering team responsible for the platform, tran
 - Many background jobs and services for data preparation and automatic reports
 - Flexible REST API
 - Role and Permission management system
-- Enterprise Compliance and Security (MFA, SOCII...)
+- Enterprise Compliance and Security (MFA, SOC 2...)

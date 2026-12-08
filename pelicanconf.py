@@ -218,7 +218,7 @@ CAREER = (
         "summary": "First architect and developer. Built the real-time energy data platform and the lean manufacturing platform.",
     },
     {
-        "years": "2012 to 2017",
+        "years": "2012 to 2016",
         "role": "R&D Engineer",
         "company": "Enertime",
         "summary": "Multi-million-dollar energy R&D projects across software, modeling and hardware.",

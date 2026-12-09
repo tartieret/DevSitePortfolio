@@ -5,6 +5,7 @@ Tags: ai
 Slug: generative-ai-from-slop-to-signal
 Authors: Thomas Tartière
 Summary: Slides from a lunch and learn on using generative AI productively and responsibly at work, without shifting the burden onto reviewers.
+PreviewImage: images/blog/slop-to-signal.jpg
 
 I gave this presentation at a lunch and learn for the team at Panevo.
 

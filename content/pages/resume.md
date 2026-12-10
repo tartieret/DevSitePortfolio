@@ -1,6 +1,6 @@
 Title: Resume
 Date: 2014-11-01 13:49
-Modified: 2026-11-09 17:07
+Modified: 2026-12-09 21:12
 Authors: Thomas Tartière
 Summary: My resume
 Template: resume

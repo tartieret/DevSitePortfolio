@@ -5,6 +5,7 @@ Tags: ai
 Slug: achieving-complex-results-with-ai-systems
 Authors: Thomas Tartière
 Summary: Slides from my talk on getting reliable, professional-grade results from a stochastic tool: aim high, plan first, and stack checks that fail in different ways.
+PreviewImage: images/blog/complex-results-ai.jpg
 
 On October 14, I gave this talk to a group of French IT professionals in Vancouver, and the next day to the team at Panevo.
 
